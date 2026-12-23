@@ -25,9 +25,9 @@ function PortraitComposition() {
         <Image
           className={styles.portrait}
           src="/images/isabel-sobre.jpg"
-          alt="Retrato de Isabel Bourscheid de vestido preto, olhando para a câmera"
-          width={1344}
-          height={1792}
+          alt="Retrato de Isabel Bourscheid de vestido listrado em preto e branco"
+          width={1328}
+          height={1664}
           sizes="(max-width: 700px) 66vw, (max-width: 1100px) 53vw, 34vw"
         />
       </div>

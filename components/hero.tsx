@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One original, unretouched photograph across every viewport.
 const heroPortrait = {
   src: "/images/isabel-hero.jpg",
-  alt: "Retrato de Isabel Bourscheid de vestido listrado em preto e branco",
+  alt: "Retrato de Isabel Bourscheid de blusa preta, olhando para a câmera",
 };
 
 export function Hero() {
